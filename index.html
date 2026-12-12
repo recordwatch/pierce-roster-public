@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Apply a saved light/dark choice before first paint (no flash).
+      try { var t = localStorage.getItem('hub-theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <title>Pierce County Jail Roster Monitor</title>
+    <!-- Google tag (gtag.js): one GA4 property for wajaildata.org + all county monitors -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LD86GBGC48"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LD86GBGC48', { content_group: 'pierce' });
+    </script>
+    <script type="module" crossorigin src="./assets/index-BEn3wtZ6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B9Rl5If_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
